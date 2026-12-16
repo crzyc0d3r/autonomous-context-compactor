@@ -1,0 +1,2 @@
+# Python 3.10+ standard library only (zero third-party runtime or test dependencies).
+# Optional live HTTP LLM summarization uses stdlib urllib.request when OPENAI_API_KEY or ANTHROPIC_API_KEY is set.
