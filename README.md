@@ -22,23 +22,7 @@ Fixed-percentage context compaction (such as a blind 85% token threshold) freque
 
 ## Architecture Flow
 
-```mermaid
-flowchart TD
-    A["Agent Step / Tool Output"] --> B["CompactionPolicy.append_entry"]
-    B --> C["ImmutableArchiveLedger (SHA-256 Hash Chain)"]
-    B --> D{"Window Usage >= 85% Hard Cap?"}
-    D -- "Yes (Safety Net)" --> E["Auto-Anchor Open Hypotheses & Files"]
-    E --> F["Execute Fallback Compaction (< 85% Target)"]
-    D -- "No" --> G["Agent Invokes compact_context(reason, keep_anchors)"]
-    G --> H{"PhaseGuard Has Unverified Edits or Pending Plans?"}
-    H -- "Yes & Usage < 85%" --> I["Defer Compaction (Zero State Loss)"]
-    I --> J["Verification Passes & Transaction Commits"]
-    J --> K["Flush Queued Compaction at Clean Phase Boundary"]
-    H -- "No (Clean Boundary)" --> L["Execute Dual-Mode Compaction"]
-    F --> M["Active WorkingWindow Updated"]
-    K --> M
-    L --> M
-```
+![Agent context is compacted at a clean phase boundary or automatically at 85% usage.](docs/architecture.svg)
 
 ## CODE MAP
 
@@ -91,7 +75,7 @@ python -B -m unittest discover -s tests -v
 
 ### 5. Optional Live LLM Summarizer Configuration
 
-By default—and whenever `OPENAI_API_KEY` and `ANTHROPIC_API_KEY` are unset or empty (`""`)—`LLMCompactionAdapter` runs 100% offline using `DeterministicSummarizer` with zero network requests. To enable live HTTP compaction summary synthesis via stdlib `urllib.request`, set either environment variable:
+The CLI demos and benchmarks always use `DeterministicSummarizer`. In Python, `CompactionPolicy` defaults to `LLMCompactionAdapter`, which uses the offline summarizer when both API keys are unset or empty. To request live HTTP summaries, set one provider key before constructing the policy.
 
 ```bash
 # OpenAI (defaults to model slug gpt-4o-mini)
