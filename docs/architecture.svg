@@ -1,49 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="808" viewBox="0 0 960 808" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="978" viewBox="0 0 960 978" role="img" aria-labelledby="title description">
   <title id="title">Agent context is compacted at a clean phase boundary or automatically at 85% usage.</title>
   <desc id="description">Each agent step enters a hash-linked archive. At 85% usage or above, the compactor protects open files and hypotheses and trims the active context. Below that threshold, a requested compaction waits until pending work passes verification. Both paths preserve recent work.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
-    <g id="db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="gauge" class="glyph"><path d="M5 35a20 20 0 1 1 38 0H5ZM9 22l4 2m4-12 2 4m12-4-2 4m10 6-4 2M24 30l7-11"/><circle cx="24" cy="30" r="3"/></g>
-    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
-    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
-    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
-    <g id="clock" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M24 11v14l9 6"/></g>
-    <g id="stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="806" rx="24"/>
-  <g class="neutral"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 227V261" class="line"/><path d="M474 257h12l-6 10Z" fill="currentColor"/></g>
-  <g class="amber"><path d="M480 339V348q0 10 -10 10H278q-10 0 -10 10V373" class="line"/><path d="M262 369h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M480 339V348q0 10 10 10H682q10 0 10 10V373" class="line"/><path d="M686 369h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M268 495V529" class="line"/><path d="M262 525h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M692 495V529" class="line"/><path d="M686 525h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M268 651V660q0 10 10 10H470q10 0 10 10V685" class="line"/><path d="M474 681h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M692 651V660q0 10 -10 10H490q-10 0 -10 10V685" class="line"/><path d="M474 681h12l-6 10Z" fill="currentColor"/></g>
-  <g class="ink"><rect class="box" x="162" y="26" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="60" r="27"/><use xlink:href="#doc" transform="translate(191 43) scale(0.71)"/><text x="511" y="68" class="main" font-size="25" >Append an agent step or tool result</text></g>
-  <g class="green"><rect class="box" x="95" y="138" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="182" r="27"/><use xlink:href="#db" transform="translate(124 165) scale(0.71)"/><text x="511" y="178" class="title" font-size="23" >Save the original entry</text><text x="511" y="204" class="body" font-size="19" >The immutable archive links each entry to the previous hash.</text></g>
-  <g class="violet"><rect class="box" x="128" y="270" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="304" r="27"/><use xlink:href="#gauge" transform="translate(157 287) scale(0.71)"/><text x="511" y="312" class="title" font-size="23" >Check context usage</text></g>
-  <g class="amber"><rect class="box" x="72" y="382" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="438" r="27"/><use xlink:href="#shield" transform="translate(101 421) scale(0.71)"/><text x="299" y="422" class="title" font-size="23" >At least 85%</text><text x="299" y="448" class="body" font-size="19" >Pin open files and hypotheses.</text><text x="299" y="472" class="body" font-size="19" >Trigger safety compaction.</text></g>
-  <g class="blue"><rect class="box" x="496" y="382" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="438" r="27"/><use xlink:href="#play" transform="translate(525 421) scale(0.71)"/><text x="723" y="422" class="title" font-size="23" >Below 85%</text><text x="723" y="448" class="body" font-size="19" >Wait for compact_context.</text><text x="723" y="472" class="body" font-size="19" >Check edits and pending plans.</text></g>
-  <g class="green"><rect class="box" x="72" y="538" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="594" r="27"/><use xlink:href="#check" transform="translate(101 577) scale(0.71)"/><text x="299" y="578" class="title" font-size="23" >Protected working set</text><text x="299" y="604" class="body" font-size="19" >Keep the anchors and reduce</text><text x="299" y="628" class="body" font-size="19" >the window below the limit.</text></g>
-  <g class="blue"><rect class="box" x="496" y="538" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="594" r="27"/><use xlink:href="#clock" transform="translate(525 577) scale(0.71)"/><text x="723" y="578" class="title" font-size="23" >Phase boundary</text><text x="723" y="604" class="body" font-size="19" >If work is unfinished, queue the</text><text x="723" y="628" class="body" font-size="19" >request until verification passes.</text></g>
-  <g class="ink"><rect class="box" x="95" y="694" width="770" height="88" rx="34"/><circle class="well" cx="141" cy="738" r="27"/><use xlink:href="#stack" transform="translate(124 721) scale(0.71)"/><text x="511" y="734" class="main" font-size="25" >Rebuild the active window</text><text x="511" y="760" class="body" font-size="19" >Keep a sliding tail with anchors or replace older spans with a summary.</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="976" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#c1d4ea"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 312V346" class="line"/><path d="M474 342h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#ffad79"><path d="M480 424V433q0 10 -10 10H278q-10 0 -10 10V458" class="line"/><path d="M262 454h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 424V433q0 10 10 10H682q10 0 10 10V458" class="line"/><path d="M686 454h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M268 665V699" class="line"/><path d="M262 695h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M692 665V699" class="line"/><path d="M686 695h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M268 821V830q0 10 10 10H470q10 0 10 10V855" class="line"/><path d="M474 851h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M692 821V830q0 10 -10 10H490q-10 0 -10 10V855" class="line"/><path d="M474 851h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#dae8fa"><rect x="162" y="26" width="636" height="68" rx="34" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 41) scale(0.950)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="68" class="inverse" font-size="25.7">Append an agent step or tool result</text></g>
+  <g color="#57e0cb"><g transform="translate(345 219) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18v43c0 17 60 17 60 0V18M11 31c0 16 60 16 60 0M11 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="41" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M23 55h4" stroke-width="3" opacity="0.9"/><path d="M90 18v43c0 17 60 17 60 0V18M90 31c0 16 60 16 60 0M90 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="120" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M102 55h4" stroke-width="3" opacity="0.9"/><path d="M169 18v43c0 17 60 17 60 0V18M169 31c0 16 60 16 60 0M169 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="199" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M181 55h4" stroke-width="3" opacity="0.9"/></g></g><text x="480" y="174" class="hero" font-size="26">Save the original entry</text><text x="480" y="200" class="detail" font-size="19.4">The immutable archive links each entry to the previous hash.</text></g>
+  <g color="#c1d4ea"><rect x="128" y="355" width="704" height="68" rx="15" fill="#203249" stroke="#849db9" stroke-width="1.7"/><g transform="translate(146 373.67) scale(0.3833)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M51 69A69 65 0 0 1 189 69" stroke-width="9" opacity=".18"/><path d="M51 69A69 65 0 0 1 154 12" stroke-width="9"/><path d="M120 68L154 24" stroke-width="4"/><circle cx="120" cy="68" r="7" fill="#101b2a"/><circle cx="120" cy="68" r="3" fill="currentColor" stroke="none"/><path d="M15 69h15" stroke-width="3" opacity="0.7"/><path d="M210 69h15" stroke-width="3" opacity="0.7"/></g></g><text x="521" y="397" class="main" font-size="23.7">Check context usage</text></g>
+  <g color="#ffad79"><g transform="translate(133 572) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="27" width="212" height="26" rx="13" opacity=".55"/><rect x="20" y="33" width="176" height="14" rx="7" fill="currentColor"/><path d="M190 13V68" stroke="#ffad79" stroke-dasharray="4 5" stroke-width="3"/></g></g><text x="268" y="503" class="hero" font-size="26">At least 85%</text><text x="268" y="529" class="detail" font-size="19.4">Pin open files and hypotheses.</text><text x="268" y="553" class="detail" font-size="19.4">Trigger safety compaction.</text></g>
+  <g color="#8eb5ff"><g transform="translate(557 572) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="27" width="212" height="26" rx="13" opacity=".55"/><rect x="20" y="33" width="104" height="14" rx="7" fill="currentColor"/><path d="M190 13V68" stroke="#ffad79" stroke-dasharray="4 5" stroke-width="3"/></g></g><text x="692" y="503" class="hero" font-size="26">Below 85%</text><text x="692" y="529" class="detail" font-size="19.4">Wait for compact_context.</text><text x="692" y="553" class="detail" font-size="19.4">Check edits and pending plans.</text></g>
+  <g color="#57e0cb"><rect x="72" y="708" width="392" height="112" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="268" y="748" class="main" font-size="23.7">Protected working set</text><text x="268" y="774" class="detail" font-size="19.4">Keep the anchors and reduce</text><text x="268" y="798" class="detail" font-size="19.4">the window below the limit.</text></g>
+  <g color="#8eb5ff"><rect x="496" y="708" width="392" height="112" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="692" y="748" class="main" font-size="23.7">Phase boundary</text><text x="692" y="774" class="detail" font-size="19.4">If work is unfinished, queue the</text><text x="692" y="798" class="detail" font-size="19.4">request until verification passes.</text></g>
+  <g color="#dae8fa"><rect x="95" y="864" width="770" height="88" rx="44" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(122 889) scale(0.950)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="904" class="inverse" font-size="25.7">Rebuild the active window</text><text x="518" y="930" class="inverse detail" font-size="18.99">Keep a sliding tail with anchors or replace older spans with a summary.</text></g>
 </svg>
